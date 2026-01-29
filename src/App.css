@@ -1,0 +1,46 @@
+:root {
+  --bg-color: #fff;
+  --text-color: #000;
+  --card-back: gray;
+}
+
+body.dark {
+  --bg-color: #121212;
+  --text-color: #fff;
+  --card-back: #333;
+}
+
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center; /* центрирует весь контент */
+}
+
+.App {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* центрирует доску */
+  box-sizing: border-box;
+}
+
+button {
+  padding: 8px 12px;
+  margin: 10px 0;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  background-color: var(--card-back);
+  color: var(--text-color);
+}
+
+button:hover {
+  opacity: 0.8;
+}

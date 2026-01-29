@@ -1,0 +1,336 @@
+{
+  "games": {
+    "Олег": {
+      "2 x 3": {
+        "cards": [
+          {
+            "id": 1,
+            "image": "/src/assets/images/card1.png",
+            "flipped": true,
+            "matched": true
+          },
+          {
+            "id": 3,
+            "image": "/src/assets/images/card2.png",
+            "flipped": true,
+            "matched": true
+          },
+          {
+            "id": 5,
+            "image": "/src/assets/images/card3.png",
+            "flipped": true,
+            "matched": true
+          },
+          {
+            "id": 2,
+            "image": "/src/assets/images/card1.png",
+            "flipped": true,
+            "matched": true
+          },
+          {
+            "id": 4,
+            "image": "/src/assets/images/card2.png",
+            "flipped": true,
+            "matched": true
+          },
+          {
+            "id": 6,
+            "image": "/src/assets/images/card3.png",
+            "flipped": true,
+            "matched": true
+          }
+        ],
+        "flips": 6,
+        "time": 2
+      },
+      "2 x 4": {
+        "cards": [
+          {
+            "id": 1,
+            "image": "/src/assets/images/card1.png",
+            "flipped": true,
+            "matched": true
+          },
+          {
+            "id": 2,
+            "image": "/src/assets/images/card1.png",
+            "flipped": true,
+            "matched": true
+          },
+          {
+            "id": 7,
+            "image": "/src/assets/images/card4.png",
+            "flipped": false,
+            "matched": false
+          },
+          {
+            "id": 5,
+            "image": "/src/assets/images/card3.png",
+            "flipped": false,
+            "matched": false
+          },
+          {
+            "id": 8,
+            "image": "/src/assets/images/card4.png",
+            "flipped": false,
+            "matched": false
+          },
+          {
+            "id": 3,
+            "image": "/src/assets/images/card2.png",
+            "flipped": false,
+            "matched": false
+          },
+          {
+            "id": 4,
+            "image": "/src/assets/images/card2.png",
+            "flipped": false,
+            "matched": false
+          },
+          {
+            "id": 6,
+            "image": "/src/assets/images/card3.png",
+            "flipped": false,
+            "matched": false
+          }
+        ],
+        "flips": 6,
+        "time": 67
+      },
+      "3 x 4": {
+        "cards": [
+          {
+            "id": 8,
+            "image": "/src/assets/images/card4.png",
+            "flipped": true,
+            "matched": true
+          },
+          {
+            "id": 11,
+            "image": "/src/assets/images/card6.png",
+            "flipped": true,
+            "matched": true
+          },
+          {
+            "id": 10,
+            "image": "/src/assets/images/card5.png",
+            "flipped": true,
+            "matched": true
+          },
+          {
+            "id": 7,
+            "image": "/src/assets/images/card4.png",
+            "flipped": true,
+            "matched": true
+          },
+          {
+            "id": 4,
+            "image": "/src/assets/images/card2.png",
+            "flipped": true,
+            "matched": true
+          },
+          {
+            "id": 9,
+            "image": "/src/assets/images/card5.png",
+            "flipped": true,
+            "matched": true
+          },
+          {
+            "id": 1,
+            "image": "/src/assets/images/card1.png",
+            "flipped": true,
+            "matched": true
+          },
+          {
+            "id": 2,
+            "image": "/src/assets/images/card1.png",
+            "flipped": true,
+            "matched": true
+          },
+          {
+            "id": 5,
+            "image": "/src/assets/images/card3.png",
+            "flipped": true,
+            "matched": true
+          },
+          {
+            "id": 3,
+            "image": "/src/assets/images/card2.png",
+            "flipped": true,
+            "matched": true
+          },
+          {
+            "id": 12,
+            "image": "/src/assets/images/card6.png",
+            "flipped": true,
+            "matched": true
+          },
+          {
+            "id": 6,
+            "image": "/src/assets/images/card3.png",
+            "flipped": true,
+            "matched": true
+          }
+        ],
+        "flips": 22,
+        "time": 15
+      }
+    },
+    "Платон": {
+      "2 x 3": {
+        "cards": [
+          {
+            "id": 2,
+            "image": "/src/assets/images/card1.png",
+            "flipped": false,
+            "matched": true
+          },
+          {
+            "id": 3,
+            "image": "/src/assets/images/card2.png",
+            "flipped": true,
+            "matched": true
+          },
+          {
+            "id": 4,
+            "image": "/src/assets/images/card2.png",
+            "flipped": true,
+            "matched": true
+          },
+          {
+            "id": 5,
+            "image": "/src/assets/images/card3.png",
+            "flipped": true,
+            "matched": true
+          },
+          {
+            "id": 1,
+            "image": "/src/assets/images/card1.png",
+            "flipped": true,
+            "matched": true
+          },
+          {
+            "id": 6,
+            "image": "/src/assets/images/card3.png",
+            "flipped": true,
+            "matched": true
+          }
+        ],
+        "flips": 13,
+        "time": 7
+      },
+      "2 x 4": {
+        "cards": [
+          {
+            "id": 7,
+            "image": "/src/assets/images/card4.png",
+            "flipped": true,
+            "matched": true
+          },
+          {
+            "id": 5,
+            "image": "/src/assets/images/card3.png",
+            "flipped": true,
+            "matched": true
+          },
+          {
+            "id": 8,
+            "image": "/src/assets/images/card4.png",
+            "flipped": true,
+            "matched": true
+          },
+          {
+            "id": 2,
+            "image": "/src/assets/images/card1.png",
+            "flipped": true,
+            "matched": true
+          },
+          {
+            "id": 4,
+            "image": "/src/assets/images/card2.png",
+            "flipped": true,
+            "matched": true
+          },
+          {
+            "id": 3,
+            "image": "/src/assets/images/card2.png",
+            "flipped": true,
+            "matched": true
+          },
+          {
+            "id": 6,
+            "image": "/src/assets/images/card3.png",
+            "flipped": true,
+            "matched": true
+          },
+          {
+            "id": 1,
+            "image": "/src/assets/images/card1.png",
+            "flipped": true,
+            "matched": true
+          }
+        ],
+        "flips": 12,
+        "time": 8
+      }
+    }
+  },
+  "scores": {
+    "2 x 3": [
+      {
+        "username": "Олег",
+        "flips": 6,
+        "time": 2
+      },
+      {
+        "username": "Олег",
+        "flips": 6,
+        "time": 2
+      },
+      {
+        "username": "Олег",
+        "flips": 6,
+        "time": 2
+      },
+      {
+        "username": "Олег",
+        "flips": 6,
+        "time": 2
+      },
+      {
+        "username": "Олег",
+        "flips": 6,
+        "time": 2
+      }
+    ],
+    "2 x 4": [
+      {
+        "username": "Олег",
+        "flips": 10,
+        "time": 5
+      },
+      {
+        "username": "Олег",
+        "flips": 8,
+        "time": 6
+      },
+      {
+        "username": "Олег",
+        "flips": 8,
+        "time": 6
+      },
+      {
+        "username": "Платон",
+        "flips": 12,
+        "time": 8
+      }
+    ],
+    "3 x 4": [
+      {
+        "username": "Олег",
+        "flips": 22,
+        "time": 15
+      }
+    ]
+  }
+}
