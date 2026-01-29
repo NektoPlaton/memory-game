@@ -1,16 +1,67 @@
-# React + Vite
+Memory Game 🧠🃏
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Проект: Игра «Память» на React с серверной частью на Node.js/Express
 
-Currently, two official plugins are available:
+Описание:
+Это классическая карточная игра «Память». Игрок переворачивает карты, чтобы найти пары одинаковых карт.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Особенности:
+Выбор размера поля: 2×3, 2×4, 3×4
+Начальная расстановка карт выполняется автоматически
+Логин и пароль для каждого игрока
 
-## React Compiler
+Звуковое сопровождение:
+Звук при совпадении карт
+Звук при несовпадении
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Статистика:
+Время игры
+Количество переворотов карт
+Тёмная и светлая тема
+Таблица рекордов для каждого размера поля
+Возможность продолжить игру при обновлении страницы или смене размера поля
+Установка
 
-## Expanding the ESLint configuration
+Клонировать репозиторий:
+[git clone https://github.com/USERNAME/memory-game.git](https://github.com/NektoPlaton/memory-game)
+cd memory-game/memory-game/memory-game
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Установить зависимости:
+npm install
+
+Запустить сервер:
+cd server
+node server.js
+
+Запустить клиент:
+cd ..
+npm run dev
+
+Открыть игру в браузере: http://localhost:5173 (либо ваш)
+Структура проекта
+memory-game/
+├─ server/          # Серверная часть (Node.js/Express)
+│  ├─ db.json       # Локальная база данных
+│  └─ server.js     # Основной серверный скрипт
+├─ src/             # Клиентская часть (React)
+│  ├─ assets/       # Картинки и звуки
+│  ├─ components/   # Компоненты React (Card, GameBoard, Login и др.)
+│  ├─ App.css
+│  ├─ Card.css
+│  └─ main.jsx
+├─ package.json
+└─ README.md
+
+Логины и рекорды
+Каждый пользователь имеет уникальный логин и пароль
+Прогресс игры и рекорды сохраняются на сервере
+Таблица рекордов обновляется автоматически после завершения игры
+
+Как играть:
+Ввести логин и пароль или зарегистрироваться
+Выбрать размер поля
+Нажать Start Game
+
+Переворачивать карты, чтобы найти пары
+
+После окончания игры результат сохраняется в таблице рекордов
